@@ -1,36 +1,36 @@
 # Lab Reflection: Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Arturas Silkauskas
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/ArturasSilkauskas/unit8_lab1
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+- The unmodified starter project files (`BuggyProgram.java`, `Task1Test.java`, `Task2Test.java`, `Task3Test.java`, `README.md`, `pom.xml`, and `.gitignore`).
 
 ## What was the purpose of this commit?
--
+- To establish a clean baseline version of the starter project in Git before making any debugging changes.
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+- Both 'testGrades()' and 'testEdges()' were failing ('95' returned '"Meets"' instead of '"Exceeds"', '85' returned '"Exceeds"' instead of '"Meets"', and '80' returned '"Does Not Meet"' instead of '"Meets"').
 
 ## What was the issue in the code?
--
+- The return strings '"Exceeds"' and '"Meets"' were swapped in the conditional branches, and conditions used strict greater-than operators ('score > 90' and 'score > 80') instead of inclusive comparisons ('>='), causing exact boundary scores of '90' and '80' to be misclassified.
 
 ## What change did you make to fix it?
--
+- Changed 'score > 90' to 'score >= 90' returning '"Exceeds"', and changed 'score > 80' to 'score >= 80' returning '"Meets"'.
 
 ## How did the tests help guide your fix?
--
+- 'testGrades()' immediately showed that the '"Exceeds"' and '"Meets"' labels were inverted, while 'testEdges()' pinpointed the off-by-one boundary bug at '90' and '80'.
 
 ---
 
