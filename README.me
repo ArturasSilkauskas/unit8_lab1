@@ -53,16 +53,16 @@ https://github.com/ArturasSilkauskas/unit8_lab1
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- 'testSumRangeReverseOrder()' was failing (returning '0' instead of '15' for 'sumRange(5, 1)'), while 'testSumRangeNormalOrder()' and 'testSumRangeSingleValue()' passed.
 
 ## What was the issue in the code?
--
+- The 'for' loop assumed 'start <= end' ('for (int i = start; i <= end; i++)'), so when 'start' was greater than 'end', the loop condition was immediately false and skipped summing the range.
 
 ## What change did you make to fix it?
--
+- Computed the lower and upper bounds using 'Math.min(start, end)' and 'Math.max(start, end)' before running the loop from 'min' to 'max'.
 
 ## How did the tests help guide your fix?
--
+- 'testSumRangeNormalOrder()' and 'testSumRangeSingleValue()' showed that ascending and single-value ranges already worked, isolating the issue to 'testSumRangeReverseOrder()' where 'start > end'.
 
 ---
 
