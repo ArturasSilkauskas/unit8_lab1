@@ -37,16 +37,16 @@ https://github.com/ArturasSilkauskas/unit8_lab1
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- All three tests ('testSumEvenNumbers()', 'testOddNumbers()', and 'testEmpty()') were failing with an 'ArrayIndexOutOfBoundsException', and the accumulator also produced results off by '+1'.
 
 ## What was the issue in the code?
--
+- The 'for' loop condition used 'i <= values.length' instead of 'i < values.length', causing an out-of-bounds array access on the final iteration, and 'sum' was initialized to '1' instead of '0'.
 
 ## What change did you make to fix it?
--
+- Changed 'int sum = 1;' to 'int sum = 0;' and updated the loop condition from 'i <= values.length' to 'i < values.length'.
 
 ## How did the tests help guide your fix?
--
+- Running 'Task2Test' immediately flagged the 'ArrayOutOfBoundsException' on all cases (including 'testEmpty()'), while 'testOddNumbers()' and 'testEmpty()' expecting '0' confirmed that 'sum' needed to start at '0'.
 
 ---
 
