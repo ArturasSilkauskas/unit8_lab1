@@ -69,26 +69,26 @@ https://github.com/ArturasSilkauskas/unit8_lab1
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+- Task 1 (`getGrade`) was the easiest to fix because the conditional structure was already in place and only required swapping the `"Exceeds"` and `"Meets"` strings and changing `>` to `>=`.
 
 ## Which task was the most difficult? Why?
--
+- Task 3 (`sumRange`) was the most difficult because the loop worked properly for standard ascending inputs and only failed on reverse-order bounds (`start > end`), requiring normalization of the bounds first.
 
 ## How did Git help you track your progress through the debugging process?
--
+- Git recorded each working fix as a separate milestone in the commit history, making it easy to verify which method was fixed at each step and revert back if a change broke existing tests.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+- Small, frequent commits isolate each logical change so that if a new bug is introduced, you can quickly identify which commit caused it and roll back without losing unrelated fixes.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+- JUnit tests clarify exact expected outputs and edge cases—such as boundary scores (`90`, `80`), empty arrays (`{}`), and reversed ranges (`5, 1`)—allowing you to verify each fix immediately rather than guessing.
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+- Completed the Overall Reflection and Commit 5 reflection sections in `README.md` and verified that my name, GitHub repository URL, and Tasks 1–3 reflections were all filled in.
 
 ## Why is it useful to document your work after completing a programming task?
--
+- Documenting the root causes, fixes, and test results creates a clear record of why changes were made, making future maintenance, code reviews, and troubleshooting much faster.
